@@ -1,1 +1,1 @@
-[aaa](\bjavascript:alert(1);)
+[aaa](jAvaSript:alert(1);)
